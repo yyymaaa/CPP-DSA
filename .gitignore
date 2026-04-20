@@ -1,0 +1,13 @@
+*
+
+!*/
+
+!*.cpp
+!*.h
+!*.hpp
+!*.md
+!*.txt
+!.gitignore
+!.png
+
+.vscode/
